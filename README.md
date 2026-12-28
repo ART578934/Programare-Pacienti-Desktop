@@ -12,4 +12,4 @@ Aplicație desktop pentru gestionarea și programarea pacienților.
 3. Salvezi sau modifici programarea.
 
 ## Prototip Figma
-https://www.figma.com/proto/https://www.figma.com/design/lhpJ3xg4Rg0RVSim0RWRcZ/Untitled?node-id=0-1&t=j0SZJYgjjUISz4r6-1 
+www.figma.com/design/lhpJ3xg4Rg0RVSim0RWRcZ/Untitled?node-id=0-1&t=j0SZJYgjjUISz4r6-1 
